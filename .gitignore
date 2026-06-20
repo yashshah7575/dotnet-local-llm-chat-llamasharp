@@ -1,0 +1,30 @@
+# Build output
+bin/
+obj/
+out/
+publish/
+[Dd]ebug/
+[Rr]elease/
+*.user
+
+# IDE / tooling
+.vs/
+.vscode/
+.idea/
+*.DS_Store
+
+# Local environment
+.env
+*.local
+
+# === Local LLM model files (NEVER commit — they are large and not ours to redistribute) ===
+*.gguf
+*.bin
+*.safetensors
+*.ggml
+models/
+
+# Test / coverage
+*.trx
+[Tt]est[Rr]esult*/
+coverage*.json

@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{610D9AEB-EA92-4D97-8324-FE8AAEA95E54}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LocalLlmChat", "src\LocalLlmChat\LocalLlmChat.csproj", "{6EE760C3-A674-4A8A-9932-3E25B469C32B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{FE1008B4-D874-4A9D-AD6C-24C7FF4B168A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LocalLlmChat.Tests", "tests\LocalLlmChat.Tests\LocalLlmChat.Tests.csproj", "{2BA28737-4A89-46A2-B89D-5BAABA2B10CD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6EE760C3-A674-4A8A-9932-3E25B469C32B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6EE760C3-A674-4A8A-9932-3E25B469C32B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6EE760C3-A674-4A8A-9932-3E25B469C32B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6EE760C3-A674-4A8A-9932-3E25B469C32B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2BA28737-4A89-46A2-B89D-5BAABA2B10CD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2BA28737-4A89-46A2-B89D-5BAABA2B10CD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2BA28737-4A89-46A2-B89D-5BAABA2B10CD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2BA28737-4A89-46A2-B89D-5BAABA2B10CD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{6EE760C3-A674-4A8A-9932-3E25B469C32B} = {610D9AEB-EA92-4D97-8324-FE8AAEA95E54}
+		{2BA28737-4A89-46A2-B89D-5BAABA2B10CD} = {FE1008B4-D874-4A9D-AD6C-24C7FF4B168A}
+	EndGlobalSection
+EndGlobal

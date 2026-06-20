@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>LocalLlmChat</RootNamespace>
+    <AssemblyName>LocalLlmChat</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="LLamaSharp" Version="0.25.0" />
+    <!--
+      Native backend. The CPU backend works everywhere (CI, Linux, Windows, macOS).
+      For better performance, swap it for the backend that matches your hardware:
+        * NVIDIA GPU : LLamaSharp.Backend.Cuda12
+        * Apple Silicon (Metal) : LLamaSharp.Backend.Metal
+      Only reference ONE backend at a time.
+    -->
+    <PackageReference Include="LLamaSharp.Backend.Cpu" Version="0.25.0" />
+
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Console" Version="8.0.1" />
+  </ItemGroup>
+
+</Project>
